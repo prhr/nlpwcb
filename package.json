@@ -12,6 +12,6 @@
     "@caijs/console-connector": "^1.0.1",
     "@nlpjs/basic": "^4.26.0",
     "node-nlp": "^4.26.0",
-    "whatsapp-web.js": "^1.18.4"
+    "whatsapp-web.js": "^1.34.7"
   }
 }
